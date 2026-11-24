@@ -2,8 +2,8 @@ class Nfcd < Formula
   desc "Watch directories and convert NFD filenames to NFC in real time"
   homepage "https://github.com/chanungdev/nfcd"
   # Prebuilt universal binaries from the release workflow, so no Rust toolchain or compile.
-  url "https://github.com/chanungdev/nfcd/releases/download/v0.2.4/nfcd-cli.tar.gz"
-  sha256 "d279b978a958c1b0602f7feb0849f9f6a3df29340a9e8890c9c41a295613cf79"
+  url "https://github.com/chanungdev/nfcd/releases/download/v0.2.5/nfcd-cli.tar.gz"
+  sha256 "3e971f9c6ae8c59eb39cf3bc470df351e5d1618ffd81da90d31f20c8aaaba191"
   license "MIT"
 
   depends_on :macos
