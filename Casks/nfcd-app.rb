@@ -1,6 +1,6 @@
 cask "nfcd-app" do
-  version "0.2.4"
-  sha256 "2fe9a7505caf322fddc9e59e0605bc704afcc9682e1df148146670d291b8fe63"
+  version "0.2.5"
+  sha256 "7448733ae8631685aa9080c26ea9dd92431f57a7003b9c5f5e36bd0e9eed0bd3"
 
   url "https://github.com/chanungdev/nfcd/releases/download/v#{version}/nfcd-app.zip"
   name "nfcd"
